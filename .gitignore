@@ -1,0 +1,10 @@
+# Everything the scripts generate: sequences, streams, reports and figures
+results/
+
+# Julia
+LocalPreferences.toml
+
+# Editors and operating systems
+.vscode/
+.DS_Store
+*~
