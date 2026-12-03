@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "two-trajectory-prbg: a pseudorandom bit generator based on the divergence between two trajectories of a fractional-order chaotic system"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/rogelioxpulido/two-trajectory-prbg"
+authors:
+  - family-names: Pulido-Luna
+    given-names: Jesus Rogelio
+    orcid: "https://orcid.org/0000-0002-5141-9915"
+    affiliation: "CICESE and Universidad Tecnológica de Tijuana, México"
+  - family-names: Rivera-Rodríguez
+    given-names: Raúl
+    orcid: "https://orcid.org/0000-0002-1968-8525"
+    affiliation: "CICESE, México"
+  - family-names: Echenausía-Monroy
+    given-names: Jose Luis
+    orcid: "https://orcid.org/0000-0001-5314-3935"
+    affiliation: "CICESE, México"
+keywords:
+  - pseudorandom bit generation
+  - fractional-order systems
+  - Chua system
+  - chaos
+  - trajectory divergence
