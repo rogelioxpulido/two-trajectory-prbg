@@ -1,5 +1,7 @@
 # two-trajectory-prbg
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24768923.svg)](https://doi.org/10.5281/zenodo.24768923)
+
 Reference implementation and experiments of the article
 
 > J. R. Pulido-Luna, R. Rivera-Rodríguez, and J. L. Echenausía-Monroy,
