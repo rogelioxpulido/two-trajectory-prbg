@@ -1,4 +1,5 @@
-cff-version: 1.2.0
+version: 1.0.1
+doi: 10.5281/zenodo.24768923
 message: "If you use this software, please cite it as below."
 title: "two-trajectory-prbg: a pseudorandom bit generator based on the divergence between two trajectories of a fractional-order chaotic system"
 version: 1.0.0
