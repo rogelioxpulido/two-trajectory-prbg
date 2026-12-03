@@ -140,6 +140,8 @@ once in `src/parameters.jl`.
 required by IEEE Access.
 
 **License.** MIT, see `LICENSE`.
-
-**Citation.** See `CITATION.cff`, or cite the archived version of this
-repository through its DOI on Zenodo.
+**Citation.** See `CITATION.cff`. The version used in the article,
+1.0.0, is archived on Zenodo as
+[10.5281/zenodo.24768924](https://doi.org/10.5281/zenodo.24768924), and
+all versions as
+[10.5281/zenodo.24768923](https://doi.org/10.5281/zenodo.24768923).
