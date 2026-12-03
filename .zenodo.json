@@ -1,7 +1,7 @@
 {
   "title": "two-trajectory-prbg: a pseudorandom bit generator based on the divergence between two trajectories of a fractional-order chaotic system",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "mit",
   "description": "Reference implementation and experiments of the article \"A Pseudorandom Bit Generator Based on the Divergence Between Two Trajectories of a Fractional-Order Chaotic System\" (J. R. Pulido-Luna, R. Rivera-Rodríguez and J. L. Echenausía-Monroy, submitted to IEEE Access). The code implements the two-trajectory generator and the single-orbit reference, and produces every figure and numerical result of the article.",
   "creators": [
